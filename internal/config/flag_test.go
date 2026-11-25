@@ -28,8 +28,8 @@ func Test_parseFlags(t *testing.T) {
 			BaseURL:         "http://localhost:8080",
 			FileStoragePath: "",
 			DataBase:        "",
-			SecretKey:       "secret key",
-			wantErr:         "",
+			SecretKey:       "",
+			wantErr:         "секретный ключ не указан",
 		},
 		{
 			name:            "не указаны флаги и env, только ключ верификации",

@@ -36,7 +36,7 @@ func ParseFlags() (Config, error) {
 	f.StringVarP(&config.BaseURL, "base-url", "b", "http://localhost:8080/unknown_short_url", "host (and port) for short urls")
 	f.StringVarP(&config.FileStoragePath, "file-storage-path", "f", "", "path to file storage for save urls")
 	f.StringVarP(&config.DataBase, "data-base", "d", "", "postgresql connection string")
-	f.StringVarP(&config.SecretKey, "secret-key", "s", "secret key", "secret key for cookies auth")
+	f.StringVarP(&config.SecretKey, "secret-key", "s", "", "secret key for cookies auth")
 	f.Parse(os.Args[1:])
 
 	err := env.Parse(&config)
